@@ -1,0 +1,16 @@
+# Ignore everything
+*
+
+# But NOT these files:
+!*.ipynb
+!*.csv
+!*.md
+!.gitignore
+
+# Ignore virtual environment folders
+Lib/
+Scripts/
+Include/
+etc/
+share/
+pyvenv.cfg
